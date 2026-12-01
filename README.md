@@ -3,7 +3,7 @@
 Lokální aplikace pro Servier CZ (projekt IPW 2026, ČVUT): páruje lékaře z CRM s pracovišti (IČP) a z veřejných dat o receptech (NZIP, SÚKL, NRPZS) počítá potenciál, podíl Servieru, segment a doporučený kanál. Výstupy: dashboard (CZ/EN), Excel s akčním plánem, tabulky pro Power BI.
 
 ## Stažení a spuštění
-1. Vpravo v sekci **Releases** otevřete nejnovější verzi a stáhněte `Servier-HCP-Radar-ke-sdileni.zip` (184 MB).
+1. Vpravo v sekci **Releases** otevřete nejnovější verzi a stáhněte `Servier-Radar.zip` (184 MB).
 2. Zip rozbalte.
 3. **macOS:** otevřete Terminal, napište `bash ` a přetáhněte do okna soubor `start.command`, pak Enter.
    **Windows:** dvojklik na `start.bat` (při hlášce „Windows ochránil váš počítač“: Další informace → Přesto spustit).
