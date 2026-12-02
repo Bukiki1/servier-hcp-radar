@@ -1,17 +1,15 @@
 # Servier HCP Radar
 
-Lokální aplikace pro Servier CZ (projekt IPW 2026, ČVUT): páruje lékaře z CRM s pracovišti (IČP) a z veřejných dat o receptech (NZIP, SÚKL, NRPZS) počítá potenciál, podíl Servieru, segment a doporučený kanál. Výstupy: dashboard (CZ/EN), Excel s akčním plánem, tabulky pro Power BI.
+Aplikace, kterou jsme připravili pro Servier v rámci projektu IPW 2026 na ČVUT. Spojí lékaře z CRM s pracovišti, kde předepisují, a z veřejných dat o receptech spočítá, jak velký je u každého lékaře trh, kolik z něj má Servier a jak ho oslovit. Výsledky ukáže v prohlížeči a připraví je i pro Excel a Power BI.
 
-## Stažení a spuštění
-1. Vpravo v sekci **Releases** otevřete nejnovější verzi a stáhněte `Servier-Radar.zip` (141 MB) a rozbalte ho.
-2. **Vložte svůj export z CRM** do složky `input` a pojmenujte ho `HCP_HCO_list.xlsx` (listy Professionals, GPs, HCO_list). Interní data Servieru v balíku nejsou.
-3. **macOS:** otevřete Terminal, napište `bash ` a přetáhněte do okna soubor `start.command`, pak Enter.
-   **Windows:** dvojklik na `start.bat` (při hlášce „Windows ochránil váš počítač“: Další informace → Přesto spustit).
-4. Dashboard se sám otevře v prohlížeči na http://localhost:8765. První start si stáhne vlastní Python a vše spočítá, trvá pár minut. Podrobnosti jsou v `START-HERE.txt`.
-5. **Power BI:** po prvním spuštění je ve složce `powerbi` návod `NAVOD_POWER_BI.txt`.
+## Jak ji spustit
+1. V části Releases (vpravo) stáhněte Servier-Radar.zip a rozbalte ho.
+2. Do složky input dejte export z CRM a pojmenujte ho HCP_HCO_list.xlsx. Data z CRM v balíku nejsou.
+3. Na Macu otevřete Terminal, napište `bash` a mezeru, přetáhněte do okna soubor start.command a stiskněte Enter. Na Windows stačí dvojklik na start.bat. Když Windows zobrazí varování, klikněte na Další informace a pak Přesto spustit.
+4. Při prvním spuštění se doinstaluje vše potřebné, chvíli to potrvá. Aplikace se pak sama otevře v prohlížeči.
+
+Postup pro Power BI je ve složce powerbi v souboru NAVOD_POWER_BI.txt.
 
 ---
 
-**EN:** Download the zip from **Releases**, unzip, put your CRM export as `input/HCP_HCO_list.xlsx`, then run `start.command` (macOS, via Terminal: `bash start.command`) or `start.bat` (Windows). The dashboard opens at http://localhost:8765. Power BI guide: `powerbi/NAVOD_POWER_BI.txt` after the first run.
-
-Balík obsahuje jen kód a veřejná data. / The package contains only code and public data.
+**English:** Download Servier-Radar.zip from Releases, unzip it, put your CRM export into the input folder as HCP_HCO_list.xlsx and run start.command (Mac) or start.bat (Windows). The app opens in your browser.
